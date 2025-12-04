@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC01_OrangeHRM_LoginAndLogout</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f4677609-6079-4fd3-bcac-36caa4d3acb4</testCaseGuid>
+</TestCaseEntity>

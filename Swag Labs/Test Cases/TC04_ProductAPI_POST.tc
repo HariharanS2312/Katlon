@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC04_ProductAPI_POST</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>948ba71e-a3d2-4d86-be05-30b440d8c76e</testCaseGuid>
+</TestCaseEntity>
